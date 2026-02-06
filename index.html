@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang cá nhân | Nguyễn Minh Quang</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 0;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+
+            /* ============================================================ */
+            /* KÍ HIỆU: CHÈN ẢNH NỀN (BACKGROUND) Ở DÒNG URL DƯỚI ĐÂY */
+            /* ============================================================ */
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop'); 
+            /* ============================================================ */
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .main-wrapper {
+            width: 90%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        /* ============================================================ */
+        /* KÍ HIỆU: ĐÂY LÀ KHUNG MỜ TRONG SUỐT VÀ ĐỔ BÓNG (GLASS CARD) */
+        /* ============================================================ */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1); /* Độ trong suốt của nền trắng */
+            backdrop-filter: blur(20px);         /* Độ mờ của nền (blur) */
+            border-radius: 30px;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2); /* Viền mờ */
+            margin-bottom: 25px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); /* ĐỔ BÓNG NỔI KHỐI (SHADOW) */
+        }
+        /* ============================================================ */
+
+        .profile-header { display: flex; align-items: center; text-align: left; gap: 20px; }
+        
+        /* KÍ HIỆU: CHÈN ẢNH ĐẠI DIỆN TRÒN */
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            object-fit: cover;
+        }
+
+        .profile-info h2 { margin: 0; font-size: 24px; color: #fff; }
+        .profile-info p { margin: 5px 0; opacity: 0.9; font-size: 14px; line-height: 1.5; }
+
+        .section-title { text-align: left; font-size: 18px; margin: 10px 0 15px 10px; font-weight: 600; }
+
+        .spotify-card {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3); /* Bóng cho khung Spotify */
+            transition: 0.3s;
+        }
+        
+        .spotify-card:hover { transform: scale(1.02); }
+
+        .btn-fb {
+            display: block;
+            background: #1877F2;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(24, 119, 242, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <h1 style="margin-bottom: 5px;">Trang cá nhân</h1>
+        <p style="margin-bottom: 30px; opacity: 0.7;">Giới thiệu bản thân</p>
+
+        <div class="glass-card">
+            <div class="profile-header">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Quang" class="avatar" alt="Avatar">
+                
+                <div class="profile-info">
+                    <h2>Nguyễn Minh Quang</h2>
+                    <p>Sinh: 20/12/2008</p>
+                    <p>Học sinh THPT Dương Xá (12D5)</p>
+                    <p>Sở thích: Nghe nhạc, xem phim</p>
+                </div>
+            </div>
+            
+            <a href="https://www.facebook.com/share/18GiJrod39/" class="btn-fb" target="_blank">Kết nối Facebook</a>
+        </div>
+
+        <div class="section-title">Nhạc tôi yêu thích</div>
+
+        <div class="spotify-card">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="spotify-card">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="spotify-card">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+    </div>
+
+</body>
+</html>
